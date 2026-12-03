@@ -55,17 +55,97 @@ p {
   font-size: var(--size-p);
 }
 
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
 nav > ul > li > a {
   font-size: var(--size-a);
   color: var(--accent300);
+  text-decoration: none;
 }
 
 button {
   color: var(--accent600);
   background-color: var(--red600);
+  padding: 2px;
+  border: 1px solid;
+  margin: 17px;
+  width: 120px;
 }
 
 button:hover {
   color: var(--red600);
   background-color: var(--accent600);
+}
+
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 25%;
+  padding: 10px;
+  border: 1px solid var(--neutral700);
+  border-radius: 2px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  border: none;
+  padding: 0;
+}
+
+.filter label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: 1px solid var(--accent500);
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--accent300);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Selected filter */
+.filter input:checked + label {
+  background-color: var(--neutral600);
+  color: var(--neutral400);
+  border-color: var(--neutral600);
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  vertical-align: middle;
+}
+
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
