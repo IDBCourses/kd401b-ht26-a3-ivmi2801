@@ -1,24 +1,27 @@
 <!doctype html>
 <html lang="en">
   <head>
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@100..900&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap" rel="stylesheet">
-    <meta charset="UTF-8" >
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@100..900&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio: [Insert Name Here]</title>
     <script src="script.js" type="module"></script>
     <!-- Optional: Link to a CSS file if desired -->
-    <link id="palette" rel="stylesheet" href="style.css" >
-    <link id="readingMode" rel="stylesheet" href="style3.css" disabled>
+    <link id="palette" rel="stylesheet" href="style.css" />
+    <link id="readingMode" rel="stylesheet" href="style3.css" disabled />
   </head>
 
   <body>
-     <div class="buttons">
-  <button id="theme" type="button">Dark mode</button>
-  <button id="readingModeButton" type="button">Reading mode</button>
-</div>
-    <header> 
+    <div class="buttons">
+      <button id="theme" type="button">Dark mode</button>
+      <button id="readingModeButton" type="button">Reading mode</button>
+    </div>
+    <header>
       <h1>Blog Site Title</h1>
       <nav>
         <ul>
@@ -46,12 +49,17 @@
         <section>
           <h3>Main Content Section</h3>
           <figure>
-            <img src=https://picsum.photos/seed/picsum/600/400
-            alt="Placeholder photo">
-          <figcaption>My project</figcaption>
+            <img
+              src="https://picsum.photos/seed/picsum/600/400"
+              alt="Placeholder photo"
+            />
+            <figcaption>My project</figcaption>
           </figure>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex minima excepturi, illo animi tempore beatae hic ab aperiam maiores incidunt repudiandae natus, debitis eos nostrum quaerat? Sed eius odit recusandae!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex minima
+            excepturi, illo animi tempore beatae hic ab aperiam maiores incidunt
+            repudiandae natus, debitis eos nostrum quaerat? Sed eius odit
+            recusandae!
           </p>
           <p>More content goes here.</p>
         </section>
@@ -75,6 +83,39 @@
     <footer>
       <p>&copy; 2025 Blog Site. All rights reserved.</p>
       <p><a href="mailto:contact@example.com">Contact Us</a></p>
+      <form action="https://formspree.io/f/mppraqry" method="POST">
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        />
+
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="your@email.com"
+          aria-describedby="email-help"
+          required
+        />
+        <p id="email-help">We'll use this to get back to you.</p>
+
+        <label for="message">Message</label>
+        <p id="message-help">Tell me a little about your project.</p>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Write your message here..."
+          aria-describedby="message-help"
+          required
+        ></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
     </footer>
   </body>
 </html>
